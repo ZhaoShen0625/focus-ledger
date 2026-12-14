@@ -1,0 +1,10 @@
+{
+  "name": "Focus Ledger",
+  "short_name": "Focus Ledger",
+  "description": "Focus timer and interactive study desk for finance job seekers",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e9eef2",
+  "theme_color": "#142033",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

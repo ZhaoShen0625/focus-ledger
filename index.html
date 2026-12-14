@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Focus Ledger</title>
+  <meta name="description" content="A study desk for finance job seekers: focus timer, interactive quant and credit lessons, an offline SQL lab, Python puzzles and interview cards.">
+  <meta name="theme-color" content="#142033">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <nav class="rail" aria-label="主导航">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span><span>Focus Ledger</span></div>
+    <button class="nav" data-view="focus" aria-current="page"><span class="nav-i" aria-hidden="true">◷</span><span>专注</span></button>
+    <button class="nav" data-view="learn"><span class="nav-i" aria-hidden="true">◈</span><span>学习</span></button>
+    <button class="nav" data-view="practice"><span class="nav-i" aria-hidden="true">⌘</span><span>练习</span></button>
+    <button class="nav" data-view="cards"><span class="nav-i" aria-hidden="true">❏</span><span>面试卡</span></button>
+    <button class="nav" data-view="progress"><span class="nav-i" aria-hidden="true">▤</span><span>进度</span></button>
+    <div class="rail-level" id="railLevel"></div>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="finance.js"></script>
+  <script src="sqlmini.js"></script>
+  <script src="core.js"></script>
+  <script src="data.js"></script>
+  <script src="content.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
